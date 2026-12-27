@@ -1,6 +1,8 @@
 body {
     min-height: 100vh;
     margin: 0;
+    display:flex;
+    flex-direction: column;
 }
 
 header {
@@ -14,4 +16,22 @@ header {
 #header{
     flex: 1;
     text-align: center;
+}
+
+main{
+    display: flex;
+    flex:1;
+    border: 2px solid red;
+    justify-content: center;
+    align-items: center;
+}
+
+dialog {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
 }
