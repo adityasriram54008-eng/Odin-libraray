@@ -13,20 +13,23 @@
         <button id="new_book">New Book</button>
     </header>
     <main>
-        <dialog class="input">
-            <label>Tilte
-                <input type="text">
-            </label>
-            <label>Author
-                <input type="text">
-            </label>
-            <label>No.of Pages
-                <input type="number">
-            </label>
-            <label>Read?
-                <input type="button">
-            </label>
-        </div>
+        <dialog id="book-dialog">
+            <form method="dialog">
+                <label>Title
+                    <input type="text" name="title">
+                </label>
+                <label>Author
+                    <input type="text" name="author">
+                </label>
+                <label>No. of Pages
+                    <input type="number" name="pages" min="1">
+                </label>
+                <label>Read?
+                    <input type="checkbox" name="read">
+                </label>
+                <button>Close</button>
+            </form>
+        </dialog>
     </main>
 </body>
 </html>

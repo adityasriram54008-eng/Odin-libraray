@@ -1,4 +1,4 @@
-const dialog = document.querySelector(".input");
-const openDialogBtn = document.querySelector("#new_book");
+const dialog = document.querySelector("#book-dialog");
+const newBookBtn = document.querySelector("#new_book");
 
-openDialogBtn.addEventListener("click", () => dialog.showModal());
+newBookBtn.addEventListener("click", () => dialog.showModal());
