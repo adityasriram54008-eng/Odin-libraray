@@ -48,18 +48,18 @@ function displayBooks()
         const r= document.createElement("p");
         const clear = document.createElement("button");
 
-        t.textContent = book.title;
-        a.textContent = book.author;
-        p.textContent = book.pages;
+        t.textContent = `Title: ${book.title}`;
+        a.textContent = `Author: ${book.author}`;
+        p.textContent = `Pages: ${book.pages}`;
         clear.textContent = "Complete";
 
         if(book.read === true)
         {
-            r.textContent = "Read";
+            r.textContent = "Status: Read";
         }
         else
         {
-            r.textContent = "Not read";
+            r.textContent = "Status: Not read";
         }
         card.append(t,a,p,r,clear);
         display.appendChild(card);
